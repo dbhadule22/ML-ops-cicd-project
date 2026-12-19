@@ -1,9 +1,10 @@
 import pandas as pd
 import joblib #automatically saves the model we have made
 from sklearn.linear_model import LinearRegression
+from pathlib import Path
 
 
-df = pd.read_csv("data.csv")
+df = pd.read_csv(Path(__file__).parent / "data.csv")
 
 x = df[['hours']]
 y = df['marks']
