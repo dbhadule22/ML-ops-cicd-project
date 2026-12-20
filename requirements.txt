@@ -2,3 +2,5 @@ pandas
 scikit-learn
 joblib
 pytest  #used to test model automatically
+flask
+gunicorn
